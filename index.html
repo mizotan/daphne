@@ -404,8 +404,140 @@
       color: var(--text);
     }
 
+    /* Early Access / Closed Test Card */
+    .tester-section {
+      padding: 40px 0 64px;
+    }
+    .tester-card {
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(212, 175, 55, 0.55);
+      border-radius: 12px;
+      padding: 32px 24px;
+      text-align: center;
+      box-shadow: 0 12px 32px rgba(34, 37, 42, 0.06);
+      font-family: "Hiragino Sans", "Noto Sans JP", 'Montserrat', sans-serif;
+    }
+    .tester-label {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 10px;
+      letter-spacing: 0.35em;
+      text-transform: uppercase;
+      color: var(--gold-dark);
+      margin-bottom: 8px;
+    }
+    .tester-title {
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--text);
+      letter-spacing: 0.08em;
+      margin-bottom: 12px;
+    }
+    .tester-lead {
+      font-size: 12.5px;
+      color: var(--muted);
+      max-width: 520px;
+      margin: 0 auto 16px;
+      line-height: 1.8;
+    }
+    .tester-steps {
+      background: rgba(249, 250, 249, 0.9);
+      border: 1px dashed rgba(155, 126, 27, 0.4);
+      border-radius: 8px;
+      padding: 12px 16px;
+      margin: 0 auto 20px;
+      max-width: 520px;
+      font-size: 12px;
+      color: var(--text);
+      text-align: left;
+      line-height: 1.8;
+    }
+    .tester-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .btn-tester-sub {
+      display: inline-block;
+      padding: 11px 18px;
+      border: 1px solid var(--silver);
+      background: #ffffff;
+      color: var(--text);
+      font-size: 12px;
+      letter-spacing: 0.04em;
+      text-decoration: none;
+      border-radius: 4px;
+      transition: all 0.25s ease;
+    }
+    .btn-tester-sub:hover {
+      border-color: var(--gold-dark);
+      color: var(--gold-dark);
+      transform: translateY(-1px);
+    }
+    .btn-tester-primary {
+      display: inline-block;
+      padding: 12px 22px;
+      border: 1px solid var(--text);
+      background: var(--text);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-decoration: none;
+      border-radius: 4px;
+      transition: all 0.25s ease;
+    }
+    .btn-tester-primary:hover {
+      background: var(--gold-dark);
+      border-color: var(--gold-dark);
+      transform: translateY(-1px);
+    }
+    .tester-qr-wrap {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 12px 16px;
+      background: var(--bg);
+      border: 1px solid var(--silver-light);
+      border-radius: 8px;
+    }
+    .tester-qr-wrap img {
+      width: 110px;
+      height: 110px;
+      display: block;
+      border-radius: 6px;
+      background: #ffffff;
+      padding: 4px;
+      margin-bottom: 6px;
+    }
+    .tester-qr-caption {
+      font-size: 11px;
+      color: var(--gold-dark);
+      letter-spacing: 0.04em;
+    }
+    .tester-note {
+      font-size: 11px;
+      color: var(--muted);
+      margin: 14px auto 0;
+      max-width: none;
+    }
+    @media (max-width: 540px) {
+      .tester-links {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .btn-tester-sub,
+      .btn-tester-primary {
+        width: 100%;
+        text-align: center;
+      }
+    }
+
     .copyright {
-      margin-top: 40px;
+      margin: 40px auto 0;
+      max-width: none;
       font-size: 10px;
       letter-spacing: 0.2em;
       color: var(--silver);
@@ -426,24 +558,43 @@
         Your face becomes flower.
       </p>
       <div class="hero-actions">
-        <a href="#" class="btn">Open App</a>
-        <span class="badge-status">Google Play Release: Coming Soon</span>
+        <span class="badge-status">先行テスト中（クローズドテスト）</span>
       </div>
     </div>
   </header>
 
-  <div style="text-align: center !important; width: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; font-family: sans-serif; color: #ffffff; background-color: #D4AF37; padding: 20px 15px; margin-top: 20px; border-radius: 8px;">
-    <!-- 日本語テキスト -->
-    <p style="text-align: center !important; margin: 0 0 4px 0; font-size: 14px; font-weight: bold; letter-spacing: 0.05em; color: #ffffff;">
-      先行プレイ（クローズドテスト）参加者スマホ用QRコード
-    </p>
-    <!-- 英語テキスト -->
-    <p style="text-align: center !important; margin: 0 0 12px 0; font-size: 12px; opacity: 0.9; letter-spacing: 0.03em; color: #ffffff;">
-      QR Code for Early Access (Closed Test) Participants (Mobile)
-    </p>
-    <!-- QRコード画像 -->
-    <img src="qr_daphne.png" alt="QR Code for Early Access (Closed Test)" style="width: 150px; height: 150px; display: block; margin: 0 auto; border-radius: 12px;">
-  </div>
+  <!-- Early Access / Closed Testing -->
+  <section id="early-access" class="tester-section" aria-labelledby="heading-tester">
+    <div class="container">
+      <div class="tester-card">
+        <div class="tester-label">Early Access / Closed Testing</div>
+        <h2 id="heading-tester" class="tester-title" style="font-family: inherit; margin-bottom: 12px;">先行プレイ（クローズドテスト）のご案内</h2>
+        <p class="tester-lead">
+          現在『Daphne ~ Flowers Human』は Google Play ストア公開に向けた先行プレイ（クローズドテスト）を実施しています。下記2ステップでどなたでも無料でご参加いただけます。<br>
+          <span lang="en" style="font-size: 11px; opacity: 0.85;">Currently in Google Play Early Access (Closed Testing). Join for free in 2 easy steps.</span>
+        </p>
+        <div class="tester-steps">
+          <strong>1.</strong> 「① 先行プレイに登録（初回のみ / Googleグループへ登録）」からグループへ参加<br>
+          <strong>2.</strong> 「② 登録後DL」またはスマホ用QRコードからアプリを入手（※初回はリンク先の「テスターになる」をタップ）
+        </div>
+        <div class="tester-links">
+          <a href="https://groups.google.com/g/bonsaiproject2026/" class="btn-tester-sub" target="_blank" rel="noopener noreferrer">
+            ① 先行プレイに登録（初回のみ / Googleグループへ登録）
+          </a>
+          <a href="https://play.google.com/apps/testing/com.bonsaiproject.daphne" class="btn-tester-primary" target="_blank" rel="noopener noreferrer">
+            ② 登録後DL（テスト参加＆ダウンロード） →
+          </a>
+        </div>
+        <div class="tester-qr-wrap">
+          <img src="qr_daphne.png" alt="Daphne ~ Flowers Human 登録後DL用QRコード" onerror="this.parentElement.style.display='none';">
+          <div class="tester-qr-caption">② 登録後DL用QR（PCでご覧の方用）</div>
+        </div>
+        <p class="tester-note">
+          ※Googleアカウントでログインして参加する無料・いつでも退会できる仕組みです。
+        </p>
+      </div>
+    </div>
+  </section>
 
   <div class="divider"><span class="divider-gem"></span></div>
 
@@ -476,8 +627,8 @@
           <p>Flowers, leaves and light gently grow over your image in real time.</p>
         </div>
         <div class="feature">
-          <h3>A small, delightful secret inside. </h3>
-          <p>It's still a secret</p>
+          <h3>A small, delightful secret inside.</h3>
+          <p>It's still a secret.</p>
         </div>
         <div class="feature">
           <h3>Collection</h3>
@@ -518,6 +669,7 @@
       <ul class="footer-nav">
         <li><a href="https://mizotan.github.io/bonsaiproject/">Portal</a></li>
         <li><a href="https://mizotan.github.io/privacypolicy/">Privacy Policy</a></li>
+        <li><a href="https://mizotan.github.io/terms/">Terms of Service</a></li>
         <li><a href="mailto:bonsai.project.2026@gmail.com">Contact</a></li>
       </ul>
 
