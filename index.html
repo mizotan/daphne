@@ -494,6 +494,12 @@
       border-color: var(--gold-dark);
       transform: translateY(-1px);
     }
+    .tester-qr-pair {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+    }
     .tester-qr-wrap {
       display: inline-flex;
       flex-direction: column;
@@ -585,9 +591,15 @@
             ② 登録後DL（テスト参加＆ダウンロード） →
           </a>
         </div>
-        <div class="tester-qr-wrap">
-          <img src="qr_daphne.png" alt="Daphne ~ Flowers Human 登録後DL用QRコード" onerror="this.parentElement.style.display='none';">
-          <div class="tester-qr-caption">② 登録後DL用QR（PCでご覧の方用）</div>
+        <div class="tester-qr-pair">
+          <div class="tester-qr-wrap">
+            <img src="qr_bonsaiproject2026.png" alt="先行プレイ登録（Googleグループ）スマホ用QRコード" onerror="this.parentElement.style.display='none';">
+            <div class="tester-qr-caption">① 先行プレイ登録QR（初回のみ）</div>
+          </div>
+          <div class="tester-qr-wrap">
+            <img src="qr_daphne.png" alt="Daphne ~ Flowers Human 登録後DL用QRコード" onerror="this.parentElement.style.display='none';">
+            <div class="tester-qr-caption">② 登録後DL用QR（Daphne）</div>
+          </div>
         </div>
         <p class="tester-note">
           ※Googleアカウントでログインして参加する無料・いつでも退会できる仕組みです。
